@@ -1,4 +1,5 @@
-def tests
+- name: Run automated tests
+  run: pytest
 import sys
 import os
 import pandas as pd
